@@ -26,7 +26,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: .github/profile-3d-settings.json
-      - name: Apply the slate palette to the tower
+      - name: Render the animated terminal tower
         run: node .github/scripts/style-contribution-tower.mjs
       - name: Commit and push contribution images
         run: |

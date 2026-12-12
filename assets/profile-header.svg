@@ -17,28 +17,28 @@
     .typing-mask {
       transform-box: fill-box;
       transform-origin: left center;
-      animation: type 910ms steps(13, end) both;
+      animation: type 8s linear infinite;
     }
     .cursor {
-      animation: move 910ms steps(13, end) both, blink 850ms step-end 910ms 4;
+      animation: move 8s linear infinite, blink 850ms step-end infinite;
     }
     .terminal-output {
-      animation: show 200ms ease-out 1050ms both;
+      animation: show 8s linear infinite;
     }
     @keyframes type {
-      from { transform: scaleX(0); }
-      to { transform: scaleX(1); }
+      0% { transform: scaleX(0); animation-timing-function: steps(13, end); }
+      14%, 100% { transform: scaleX(1); }
     }
     @keyframes move {
-      from { transform: translateX(0); }
-      to { transform: translateX(235px); }
+      0% { transform: translateX(0); animation-timing-function: steps(13, end); }
+      14%, 100% { transform: translateX(235px); }
     }
     @keyframes blink {
       50% { opacity: 0; }
     }
     @keyframes show {
-      from { opacity: 0; }
-      to { opacity: 1; }
+      0%, 15% { opacity: 0; }
+      19%, 100% { opacity: 1; }
     }
     @media (prefers-reduced-motion: reduce) {
       .typing-mask, .cursor, .terminal-output { animation: none; }

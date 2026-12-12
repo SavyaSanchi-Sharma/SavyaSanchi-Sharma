@@ -6,11 +6,9 @@ I build GPU inference runtimes and systems software in C++ and Rust. My open-sou
 
 [LinkedIn](https://linkedin.com/in/savya-sanchi-sharma-001a3b288) · [GitHub repositories](https://github.com/SavyaSanchi-Sharma?tab=repositories) · [X](https://x.com/coffeendcompile)
 
-[3D Contribution Tower](#3d-contribution-tower) · [Tech stack](#tech-stack) · [OpenCV contributions](#opencv-510)
-
 ## 3D Contribution Tower
 
-<img src="./profile-3d-contrib/profile-slate.svg" alt="3D calendar of GitHub contributions and the built-in activity radar, including pull request reviews" width="100%">
+<img src="./profile-3d-contrib/profile-terminal.svg" alt="3D calendar of GitHub contributions and the built-in activity radar, including pull request reviews" width="100%">
 
 ## Tech stack
 
