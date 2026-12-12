@@ -9,10 +9,10 @@ on:
     paths:
       - ".github/workflows/3d-contribution-tower.yml"
       - ".github/profile-3d-settings.json"
-      - ".github/scripts/update-profile-graphs.mjs"
+      - ".github/scripts/style-contribution-tower.mjs"
 
 concurrency:
-  group: profile-contribution-graphs
+  group: profile-contribution-tower
 
 jobs:
   generate:
@@ -26,10 +26,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: .github/profile-3d-settings.json
-      - name: Generate matching contribution and review graphs
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node .github/scripts/update-profile-graphs.mjs
+      - name: Apply the slate palette to the tower
+        run: node .github/scripts/style-contribution-tower.mjs
       - name: Commit and push contribution images
         run: |
           git config user.name 'github-actions[bot]'
@@ -38,5 +36,5 @@ jobs:
           if git diff --cached --quiet; then
             exit 0
           fi
-          git commit -m 'Update profile contribution and review graphs'
+          git commit -m 'Update 3D contribution tower'
           git push

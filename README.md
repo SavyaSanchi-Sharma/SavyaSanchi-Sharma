@@ -1,16 +1,24 @@
 # Savya Sanchi Sharma
 
-<img src="./assets/profile-header.svg" alt="Low-level GPU and AI inference engineering" width="100%">
+<img src="./assets/profile-header.svg" alt="Terminal typewriter banner for low-level GPU and AI inference in C++ and Rust" width="100%">
 
 I build GPU inference runtimes and systems software in C++ and Rust. My open-source work focuses on GPU execution, device memory, and making software run efficiently across hardware backends. I study Data Science and Artificial Intelligence at IIIT Dharwad.
 
 [LinkedIn](https://linkedin.com/in/savya-sanchi-sharma-001a3b288) · [GitHub repositories](https://github.com/SavyaSanchi-Sharma?tab=repositories) · [X](https://x.com/coffeendcompile)
 
-[Tech stack](#tech-stack) · [OpenCV contributions](#opencv-510) · [Activity graphs](#github-activity)
+[3D Contribution Tower](#3d-contribution-tower) · [Tech stack](#tech-stack) · [OpenCV contributions](#opencv-510)
+
+## 3D Contribution Tower
+
+<img src="./profile-3d-contrib/profile-slate.svg" alt="3D calendar of GitHub contributions and the built-in activity radar, including pull request reviews" width="100%">
 
 ## Tech stack
 
-<img src="./assets/tech-stack.svg" alt="Systems languages: C++, Rust, C, Python. GPU and parallel computing: CUDA, cuDNN, cuBLAS, HIP, OpenMP. Inference: OpenCV DNN, ONNX, PyTorch. Build and backend: Linux, CMake, Axum, Tokio." width="100%">
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-B54922?style=for-the-badge&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/Python-285980?style=for-the-badge&logo=python&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-EAC32C?style=for-the-badge&logo=linux&logoColor=111111)
+
+![CUDA](https://img.shields.io/badge/CUDA-4D7600?style=for-the-badge&logo=nvidia&logoColor=white) ![cuDNN](https://img.shields.io/badge/cuDNN-3E6700?style=for-the-badge&logo=nvidia&logoColor=white) ![cuBLAS](https://img.shields.io/badge/cuBLAS-325600?style=for-the-badge&logo=nvidia&logoColor=white) ![HIP / ROCm](https://img.shields.io/badge/HIP%20%2F%20ROCm-AC2028?style=for-the-badge&logo=amd&logoColor=white) ![OpenMP](https://img.shields.io/badge/OpenMP-1C5379?style=for-the-badge)
+
+![OpenCV DNN](https://img.shields.io/badge/OpenCV%20DNN-4D3D98?style=for-the-badge&logo=opencv&logoColor=white) ![ONNX](https://img.shields.io/badge/ONNX-41485F?style=for-the-badge&logo=onnx&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-B63B26?style=for-the-badge&logo=pytorch&logoColor=white)
 
 ## OpenCV 5.1.0
 
@@ -49,8 +57,3 @@ I build GPU inference runtimes and systems software in C++ and Rust. My open-sou
 | [Industrial Inspection System](https://github.com/SavyaSanchi-Sharma/AI-Powered-Industrial-Inspection-System) | Rust-coordinated camera pipelines for anomaly detection, dimensional measurement, and assembly verification. |
 | [Speech Recognition on FPGA](https://github.com/SavyaSanchi-Sharma/Speech-Recognition-on-FPGA) | Audio preparation and MFCC feature extraction for keyword recognition on the Cora Z7. |
 
-## GitHub activity
-
-<img src="./profile-3d-contrib/profile-reviews.svg" alt="Monthly pull request review activity over 12 calendar months" width="100%">
-
-<img src="./profile-3d-contrib/profile-slate.svg" alt="3D calendar of GitHub contributions" width="100%">
