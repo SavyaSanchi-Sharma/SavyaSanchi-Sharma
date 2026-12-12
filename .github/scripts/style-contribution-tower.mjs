@@ -1,6 +1,6 @@
 import { readFile, writeFile } from 'node:fs/promises'
 
-const towerFile = 'profile-3d-contrib/profile-terminal.svg'
+const towerFile = 'profile-3d-contrib/profile-arch-terminal.svg'
 const palette = ['#d6d6d6', '#b6b6b6', '#9b9b9b', '#7d7d7d', '#616161', '#474747']
 
 function styleTower(svg) {
@@ -39,7 +39,7 @@ function frameTower(svg) {
   if (!body) throw new Error('The contribution tower SVG dimensions have changed')
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="998" viewBox="0 0 1280 998" role="img" aria-labelledby="tower-title">
-  <title id="tower-title">GitHub contribution calendar and activity radar</title>
+  <title id="tower-title">GitHub contribution calendar and activity radar in an Arch Linux terminal</title>
   <defs>
     <clipPath id="tower-window"><rect x="1" y="1" width="1278" height="996" rx="18"/></clipPath>
     <clipPath id="tower-command"><rect class="tower-type" x="0" y="-27" width="510" height="36"/></clipPath>
@@ -71,8 +71,9 @@ function frameTower(svg) {
     <circle cx="62" cy="24" r="5" fill="#a6a6a6"/>
     <g style="font-family: ui-monospace, Consolas, monospace" fill="#d7d7d7">
       <text x="640" y="30" text-anchor="middle" font-size="20" fill="#b7b7b7" style="font-family: inherit">archlinux</text>
-      <text x="30" y="88" font-size="25" fill="#949da9" style="font-family: inherit">┌──(<tspan fill="#a8beb0">guy_who_likes_to_code@archlinux</tspan>)-[<tspan fill="#aebcd2">~/github/SavyaSanchi-Sharma (main)</tspan>]</text>
-      <text x="30" y="123" font-size="25" fill="#a8beb0" style="font-family: inherit">└─$</text>
+      <path d="M73 80H34V114H61" fill="none" stroke="#949da9" stroke-width="1.5"/>
+      <text x="75" y="88" font-size="25" fill="#949da9" style="font-family: inherit">(<tspan fill="#a8beb0">guy_who_likes_to_code@archlinux</tspan>)-[<tspan fill="#aebcd2">~/github/SavyaSanchi-Sharma (main)</tspan>]</text>
+      <text x="63" y="123" font-size="25" fill="#a8beb0" style="font-family: inherit">$</text>
       <g transform="translate(86 123)">
         <text font-size="25" textLength="500" lengthAdjust="spacingAndGlyphs" clip-path="url(#tower-command)" style="font-family: inherit">gh api graphql --input query.json</text>
         <rect class="tower-caret" x="510" y="-19" width="11" height="22" rx="1" fill="#bdbdbd"/>

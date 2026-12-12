@@ -8,7 +8,7 @@ I build GPU inference runtimes and systems software in C++ and Rust. My open-sou
 
 ## 3D Contribution Tower
 
-<img src="./profile-3d-contrib/profile-terminal.svg" alt="3D calendar of GitHub contributions and the built-in activity radar, including pull request reviews" width="100%">
+<img src="./profile-3d-contrib/profile-arch-terminal.svg" alt="Arch Linux terminal with a 3D GitHub contribution calendar and activity radar, including pull request reviews" width="100%">
 
 ## Tech stack
 

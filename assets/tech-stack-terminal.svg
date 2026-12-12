@@ -29,8 +29,9 @@
     <circle cx="42" cy="23" r="5" fill="#767c85"/>
     <circle cx="60" cy="23" r="5" fill="#9299a3"/>
     <text x="480" y="29" text-anchor="middle" fill="#aeb6c3" font-size="16">archlinux</text>
-    <text x="34" y="84" fill="#949da9" font-size="20">┌──(<tspan fill="#a8beb0">guy_who_likes_to_code@archlinux</tspan>)-[<tspan fill="#aebcd2">~/github/SavyaSanchi-Sharma (main)</tspan>]</text>
-    <text x="34" y="118" fill="#a8beb0" font-size="24">└─$</text>
+    <path d="M70 77H38V110H60" fill="none" stroke="#949da9" stroke-width="1.5"/>
+    <text x="72" y="84" fill="#949da9" font-size="20">(<tspan fill="#a8beb0">guy_who_likes_to_code@archlinux</tspan>)-[<tspan fill="#aebcd2">~/github/SavyaSanchi-Sharma (main)</tspan>]</text>
+    <text x="62" y="118" fill="#a8beb0" font-size="24">$</text>
     <g transform="translate(90 118)">
       <text fill="#e4e8ef" font-size="24" textLength="252" lengthAdjust="spacingAndGlyphs" clip-path="url(#command-clip)">cat tech-stack.txt</text>
       <rect class="command-cursor" x="255" y="-19" width="10" height="22" rx="1" fill="#aebcd2"/>
