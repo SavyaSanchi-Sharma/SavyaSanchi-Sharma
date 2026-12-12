@@ -1,0 +1,47 @@
+name: Profile contribution tower
+on:
+  schedule:
+    - cron: '30 21 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-3d.yml'
+permissions:
+  contents: read
+concurrency:
+  group: profile-tower
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Publish contribution tower
+        run: |
+          set -eu
+          test -s profile-3d-contrib/profile-night-green.svg
+          mkdir -p assets
+          cp profile-3d-contrib/profile-night-green.svg assets/contributions.svg
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path('README.md')
+          s = p.read_text()
+          start = '<!-- CONTRIBUTION_TOWER_START -->'
+          end = '<!-- CONTRIBUTION_TOWER_END -->'
+          a, b = s.index(start) + len(start), s.index(end)
+          p.write_text(s[:a] + '\n<p align="center"><img src="assets/contributions.svg" alt="3D GitHub contribution calendar" width="100%"></p>\n' + s[b:])
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/contributions.svg README.md
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: refresh contribution tower'
+            git push
+          fi
