@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 296" role="img" aria-labelledby="title desc">
+  <title id="title">Pull request reviews</title>
+  <desc id="desc">Monthly review counts, current month to date. Jan 2026: 0, Feb 2026: 0, Mar 2026: 0, Apr 2026: 0, May 2026: 0, Jun 2026: 0, Jul 2026: 0, Aug 2026: 3, Sep 2026: 8, Oct 2026: 24, Nov 2026: 63, Dec 2026: 92.</desc>
+  <defs>
+    <linearGradient id="review-background" x2="1" y2="1">
+      <stop stop-color="#0a111d"/>
+      <stop offset="1" stop-color="#1a2c43"/>
+    </linearGradient>
+    <linearGradient id="review-bar" x2="0" y2="1">
+      <stop stop-color="#89a9d1"/>
+      <stop offset="1" stop-color="#3c587c"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="959" height="295" rx="16" fill="url(#review-background)" stroke="#2c415e"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="38" y="44" fill="#e6eefb" font-size="27" font-weight="700">Pull request reviews</text>
+    <text x="38" y="73" fill="#aec2de" font-size="17">Last 12 calendar months · current month to date</text>
+  </g>
+  <path d="M38 242H922" stroke="#526b8b"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" text-anchor="middle">
+    <g>
+      <rect x="55" y="242" width="36" height="0" rx="4" fill="url(#review-bar)"/>
+      <text x="73" y="234" fill="#e6eefb" font-size="16">0</text>
+      <text x="73" y="271" fill="#aec2de" font-size="16">Jan</text>
+    </g>
+    <g>
+      <rect x="129" y="242" width="36" height="0" rx="4" fill="url(#review-bar)"/>
+      <text x="147" y="234" fill="#e6eefb" font-size="16">0</text>
+      <text x="147" y="271" fill="#aec2de" font-size="16">Feb</text>
+    </g>
+    <g>
+      <rect x="203" y="242" width="36" height="0" rx="4" fill="url(#review-bar)"/>
+      <text x="221" y="234" fill="#e6eefb" font-size="16">0</text>
+      <text x="221" y="271" fill="#aec2de" font-size="16">Mar</text>
+    </g>
+    <g>
+      <rect x="277" y="242" width="36" height="0" rx="4" fill="url(#review-bar)"/>
+      <text x="295" y="234" fill="#e6eefb" font-size="16">0</text>
+      <text x="295" y="271" fill="#aec2de" font-size="16">Apr</text>
+    </g>
+    <g>
+      <rect x="351" y="242" width="36" height="0" rx="4" fill="url(#review-bar)"/>
+      <text x="369" y="234" fill="#e6eefb" font-size="16">0</text>
+      <text x="369" y="271" fill="#aec2de" font-size="16">May</text>
+    </g>
+    <g>
+      <rect x="425" y="242" width="36" height="0" rx="4" fill="url(#review-bar)"/>
+      <text x="443" y="234" fill="#e6eefb" font-size="16">0</text>
+      <text x="443" y="271" fill="#aec2de" font-size="16">Jun</text>
+    </g>
+    <g>
+      <rect x="499" y="242" width="36" height="0" rx="4" fill="url(#review-bar)"/>
+      <text x="517" y="234" fill="#e6eefb" font-size="16">0</text>
+      <text x="517" y="271" fill="#aec2de" font-size="16">Jul</text>
+    </g>
+    <g>
+      <rect x="573" y="238" width="36" height="4" rx="4" fill="url(#review-bar)"/>
+      <text x="591" y="230" fill="#e6eefb" font-size="16">3</text>
+      <text x="591" y="271" fill="#aec2de" font-size="16">Aug</text>
+    </g>
+    <g>
+      <rect x="647" y="231" width="36" height="11" rx="4" fill="url(#review-bar)"/>
+      <text x="665" y="223" fill="#e6eefb" font-size="16">8</text>
+      <text x="665" y="271" fill="#aec2de" font-size="16">Sep</text>
+    </g>
+    <g>
+      <rect x="721" y="208" width="36" height="34" rx="4" fill="url(#review-bar)"/>
+      <text x="739" y="200" fill="#e6eefb" font-size="16">24</text>
+      <text x="739" y="271" fill="#aec2de" font-size="16">Oct</text>
+    </g>
+    <g>
+      <rect x="795" y="153" width="36" height="89" rx="4" fill="url(#review-bar)"/>
+      <text x="813" y="145" fill="#e6eefb" font-size="16">63</text>
+      <text x="813" y="271" fill="#aec2de" font-size="16">Nov</text>
+    </g>
+    <g>
+      <rect x="869" y="112" width="36" height="130" rx="4" fill="#9dbde7"/>
+      <text x="887" y="104" fill="#e6eefb" font-size="16">92</text>
+      <text x="887" y="271" fill="#aec2de" font-size="16">Dec</text>
+    </g>
+  </g>
+</svg>
