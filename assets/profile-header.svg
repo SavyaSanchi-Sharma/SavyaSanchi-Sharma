@@ -1,20 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 156" role="img" aria-labelledby="title desc">
-  <title id="title">Low-level GPU and AI inference engineering</title>
-  <desc id="desc">C++, CUDA, cuDNN, HIP and ONNX</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="236" viewBox="0 0 960 236" role="img" aria-labelledby="title desc">
+  <title id="title">Low-level GPU and AI inference</title>
+  <desc id="desc">C++, Rust, CUDA, cuDNN, HIP and ONNX</desc>
   <defs>
     <linearGradient id="background" x2="1" y2="1">
-      <stop stop-color="#0a111d"/>
-      <stop offset="1" stop-color="#1a2c43"/>
+      <stop stop-color="#080f19"/>
+      <stop offset="1" stop-color="#192a42"/>
     </linearGradient>
-    <linearGradient id="rule">
-      <stop stop-color="#a6c4eb"/>
-      <stop offset="1" stop-color="#51739d" stop-opacity="0"/>
+    <linearGradient id="accent">
+      <stop stop-color="#b4cef2"/>
+      <stop offset="1" stop-color="#526e94" stop-opacity="0.25"/>
     </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#5278af" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#5278af" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="958" height="234" rx="17"/>
+    </clipPath>
   </defs>
-  <rect x="0.5" y="0.5" width="959" height="155" rx="16" fill="url(#background)" stroke="#2c415e"/>
-  <path d="M38 35H264" stroke="url(#rule)" stroke-width="2"/>
+  <rect x="0.5" y="0.5" width="959" height="235" rx="18" fill="url(#background)" stroke="#334c6d"/>
+  <g clip-path="url(#frame)">
+    <ellipse cx="815" cy="121" rx="243" ry="170" fill="url(#light)"/>
+    <g fill="none" stroke="#789ac5" stroke-width="1.5">
+      <path d="M618 73h43l25 25h33M618 118h101M618 163h43l25-25h33" opacity="0.42"/>
+      <path d="M861 98h25l28-29h46M861 118h99M861 138h25l28 29h46" opacity="0.42"/>
+      <path d="M762 49V30l-15-15V0m43 49V0m29 49V30l15-15V0M762 187v19l-15 15v15m43-49v49m29-49v19l15 15v15" opacity="0.32"/>
+      <rect x="719" y="49" width="142" height="138" rx="16" fill="#101f33" stroke="#5578a3"/>
+      <rect x="741" y="71" width="98" height="94" rx="9" fill="#1c334e" stroke="#86a8d4"/>
+      <path d="M773 71v94m33-94v94m-65-63h98m-98 32h98" opacity="0.4"/>
+    </g>
+    <g fill="#a9c7ef">
+      <rect x="779" y="109" width="21" height="19" rx="3" opacity="0.95"/>
+      <rect x="811" y="78" width="21" height="18" rx="3" opacity="0.54"/>
+      <rect x="747" y="141" width="20" height="17" rx="3" opacity="0.46"/>
+    </g>
+  </g>
+  <path d="M44 36h140" stroke="url(#accent)" stroke-width="2"/>
   <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-    <text x="38" y="88" fill="#e6eefb" font-weight="700" font-size="40">Low-level GPU and AI inference</text>
-    <text x="39" y="122" fill="#aec2de" font-size="21">C++ · CUDA · cuDNN · HIP · ONNX</text>
+    <text x="44" y="103" fill="#eef4ff" font-weight="700" font-size="52">Low-level GPU</text>
+    <text x="44" y="156" fill="#bdcff0" font-weight="650" font-size="52">and AI inference</text>
+    <text x="46" y="199" fill="#a4b9d7" font-size="23">C++ · Rust · CUDA · cuDNN · HIP · ONNX</text>
   </g>
 </svg>

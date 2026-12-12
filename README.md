@@ -2,9 +2,15 @@
 
 <img src="./assets/profile-header.svg" alt="Low-level GPU and AI inference engineering" width="100%">
 
-I contribute to OpenCV’s inference runtime, working on CUDA execution, cuDNN JIT, graph optimization, and device memory in C++. I study Data Science and Artificial Intelligence at IIIT Dharwad.
+I build GPU inference runtimes and systems software in C++ and Rust. My open-source work focuses on GPU execution, device memory, and making software run efficiently across hardware backends. I study Data Science and Artificial Intelligence at IIIT Dharwad.
 
 [LinkedIn](https://linkedin.com/in/savya-sanchi-sharma-001a3b288) · [GitHub repositories](https://github.com/SavyaSanchi-Sharma?tab=repositories) · [X](https://x.com/coffeendcompile)
+
+[Tech stack](#tech-stack) · [OpenCV contributions](#opencv-510) · [Activity graphs](#github-activity)
+
+## Tech stack
+
+<img src="./assets/tech-stack.svg" alt="Systems languages: C++, Rust, C, Python. GPU and parallel computing: CUDA, cuDNN, cuBLAS, HIP, OpenMP. Inference: OpenCV DNN, ONNX, PyTorch. Build and backend: Linux, CMake, Axum, Tokio." width="100%">
 
 ## OpenCV 5.1.0
 
@@ -45,6 +51,6 @@ I contribute to OpenCV’s inference runtime, working on CUDA execution, cuDNN J
 
 ## GitHub activity
 
-<img src="./profile-3d-contrib/profile-slate.svg" alt="3D calendar of GitHub contributions" width="100%">
-
 <img src="./profile-3d-contrib/profile-reviews.svg" alt="Monthly pull request review activity over 12 calendar months" width="100%">
+
+<img src="./profile-3d-contrib/profile-slate.svg" alt="3D calendar of GitHub contributions" width="100%">
