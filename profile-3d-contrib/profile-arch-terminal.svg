@@ -2,7 +2,7 @@
   <title id="tower-title">GitHub contribution calendar and activity radar in an Arch Linux terminal</title>
   <defs>
     <clipPath id="tower-window"><rect x="1" y="1" width="1278" height="996" rx="18"/></clipPath>
-    <clipPath id="tower-command"><rect class="tower-type" x="0" y="-27" width="510" height="36"/></clipPath>
+    <clipPath id="tower-command"><rect class="tower-type" x="0" y="-27" width="500" height="36"/></clipPath>
   </defs>
   <style>
     @media (prefers-reduced-motion: no-preference) {
@@ -11,9 +11,10 @@
         transform-origin: left center;
         animation: tower-type 950ms steps(33, end) both;
       }
-      .tower-caret { animation: tower-caret 800ms step-end infinite; }
-      .tower-output { animation: tower-output 550ms ease-out 850ms both; }
+      .tower-caret { animation: tower-cursor 950ms steps(33, end) both, tower-caret 800ms step-end 950ms infinite; }
+      .tower-output { animation: tower-output 550ms ease-out 950ms both; }
       @keyframes tower-type { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+      @keyframes tower-cursor { from { transform: translateX(-500px); } to { transform: translateX(0); } }
       @keyframes tower-caret { 50% { opacity: 0; } }
       @keyframes tower-output {
         from { opacity: 0; translate: 0 14px; }
@@ -79,11 +80,11 @@ rect.stroke-bg:nth-of-type(6), path.stroke-bg:nth-of-type(6) { fill: #474747 !im
     <g style="font-family: ui-monospace, Consolas, monospace" fill="#d7d7d7">
       <text x="640" y="30" text-anchor="middle" font-size="20" fill="#b7b7b7" style="font-family: inherit">archlinux</text>
       <path d="M73 80H34V114H61" fill="none" stroke="#949da9" stroke-width="1.5"/>
-      <text x="75" y="88" font-size="25" fill="#949da9" style="font-family: inherit">(<tspan fill="#a8beb0">guy_who_likes_to_code@archlinux</tspan>)-[<tspan fill="#aebcd2">~/github/SavyaSanchi-Sharma (main)</tspan>]</text>
+      <text x="75" y="88" font-size="25" fill="#949da9" textLength="990" lengthAdjust="spacingAndGlyphs" style="font-family: inherit">(<tspan fill="#a8beb0">guy_who_likes_to_code@archlinux</tspan>)-[<tspan fill="#aebcd2">~/github/SavyaSanchi-Sharma (main)</tspan>]</text>
       <text x="63" y="123" font-size="25" fill="#a8beb0" style="font-family: inherit">$</text>
       <g transform="translate(86 123)">
         <text font-size="25" textLength="500" lengthAdjust="spacingAndGlyphs" clip-path="url(#tower-command)" style="font-family: inherit">gh api graphql --input query.json</text>
-        <rect class="tower-caret" x="510" y="-19" width="11" height="22" rx="1" fill="#bdbdbd"/>
+        <rect class="tower-caret" x="503" y="-19" width="11" height="22" rx="1" fill="#bdbdbd"/>
       </g>
     </g>
   </g>

@@ -1,6 +1,6 @@
 # Savya Sanchi Sharma
 
-<img src="./assets/profile-header.svg" alt="Terminal typewriter banner for low-level GPU and AI inference in C++ and Rust" width="100%">
+<img src="./assets/arch-profile-header.svg" alt="Terminal typewriter banner for low-level GPU inference and computer vision in C++ and Rust" width="100%">
 
 I build GPU inference runtimes and systems software in C++ and Rust. My open-source work focuses on GPU execution, device memory, and making software run efficiently across hardware backends. I study Data Science and Artificial Intelligence at IIIT Dharwad.
 
@@ -12,7 +12,7 @@ I build GPU inference runtimes and systems software in C++ and Rust. My open-sou
 
 ## Tech stack
 
-<img src="./assets/tech-stack-terminal.svg" alt="Languages: C, C++, Rust, Python, Bash. GPU: CUDA, cuDNN, cuBLAS, HIP, ROCm, OpenMP. Inference and vision: OpenCV DNN, ONNX, PyTorch, OpenCV, NumPy. Low-level: CUDA Graphs, SIMD, RISC-V RVV, LLVM. Toolchain: Arch Linux, CMake, Git, Docker, Kubernetes. Backend: Axum, Tokio, Actix, FastAPI, PostgreSQL." width="100%">
+<img src="./assets/arch-tech-stack.svg" alt="Languages: C, C++, Rust, Python, Bash. GPU: CUDA, cuDNN, cuBLAS, HIP, ROCm, OpenMP. Inference and vision: OpenCV DNN, ONNX, PyTorch, OpenCV, NumPy. Low-level: CUDA Graphs, SIMD, RISC-V RVV, LLVM. Toolchain: Arch Linux, CMake, Git, Docker, Kubernetes. Backend: Axum, Tokio, Actix, FastAPI, PostgreSQL." width="100%">
 
 ## OpenCV 5.1.0
 

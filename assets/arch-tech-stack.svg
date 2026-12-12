@@ -13,7 +13,7 @@
     .type-mask { transform-box: fill-box; transform-origin: left center; }
     @media (prefers-reduced-motion: no-preference) {
       .type-mask { animation: type-command 1s steps(18, end) both; }
-      .command-cursor { animation: move-cursor 1s steps(18, end) both, cursor-blink .9s step-end infinite; }
+      .command-cursor { animation: move-cursor 1s steps(18, end) both, cursor-blink .9s step-end 1s infinite; }
       .command-output { animation: show-output .35s ease-out 1s both; }
       @keyframes type-command { from { transform: scaleX(0); } to { transform: scaleX(1); } }
       @keyframes move-cursor { from { transform: translateX(-252px); } to { transform: translateX(0); } }
@@ -30,7 +30,7 @@
     <circle cx="60" cy="23" r="5" fill="#9299a3"/>
     <text x="480" y="29" text-anchor="middle" fill="#aeb6c3" font-size="16">archlinux</text>
     <path d="M70 77H38V110H60" fill="none" stroke="#949da9" stroke-width="1.5"/>
-    <text x="72" y="84" fill="#949da9" font-size="20">(<tspan fill="#a8beb0">guy_who_likes_to_code@archlinux</tspan>)-[<tspan fill="#aebcd2">~/github/SavyaSanchi-Sharma (main)</tspan>]</text>
+    <text x="72" y="84" fill="#949da9" font-size="20" textLength="790" lengthAdjust="spacingAndGlyphs">(<tspan fill="#a8beb0">guy_who_likes_to_code@archlinux</tspan>)-[<tspan fill="#aebcd2">~/github/SavyaSanchi-Sharma (main)</tspan>]</text>
     <text x="62" y="118" fill="#a8beb0" font-size="24">$</text>
     <g transform="translate(90 118)">
       <text fill="#e4e8ef" font-size="24" textLength="252" lengthAdjust="spacingAndGlyphs" clip-path="url(#command-clip)">cat tech-stack.txt</text>
