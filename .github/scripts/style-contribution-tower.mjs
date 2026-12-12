@@ -23,7 +23,7 @@ function styleTower(svg) {
   }
 }
 `
-  const gradient = '<defs><linearGradient id="graphite-background" x2="1" y2="1"><stop stop-color="#050505"/><stop offset="1" stop-color="#1a1a1a"/></linearGradient></defs>'
+  const gradient = '<defs><linearGradient id="graphite-background" x2="1" y2="1"><stop stop-color="#080a0d"/><stop offset="1" stop-color="#17191d"/></linearGradient></defs>'
   const background = /(<rect\b[^>]*\bclass=")fill-bg("[^>]*>)/
 
   if (!background.test(svg) || !svg.includes('</style>')) {
@@ -38,10 +38,10 @@ function frameTower(svg) {
   const body = svg.match(/^<svg\b[^>]*\bviewBox="0 0 1280 850"[^>]*>([\s\S]*)<\/svg>\s*$/)
   if (!body) throw new Error('The contribution tower SVG dimensions have changed')
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="964" viewBox="0 0 1280 964" role="img" aria-labelledby="tower-title">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="998" viewBox="0 0 1280 998" role="img" aria-labelledby="tower-title">
   <title id="tower-title">GitHub contribution calendar and activity radar</title>
   <defs>
-    <clipPath id="tower-window"><rect x="1" y="1" width="1278" height="962" rx="18"/></clipPath>
+    <clipPath id="tower-window"><rect x="1" y="1" width="1278" height="996" rx="18"/></clipPath>
     <clipPath id="tower-command"><rect class="tower-type" x="0" y="-27" width="510" height="36"/></clipPath>
   </defs>
   <style>
@@ -61,18 +61,19 @@ function frameTower(svg) {
       }
     }
   </style>
-  <rect x="0.5" y="0.5" width="1279" height="963" rx="19" fill="#080808" stroke="#3d3d3d"/>
+  <rect x="0.5" y="0.5" width="1279" height="997" rx="19" fill="#080a0d" stroke="#363940"/>
   <g clip-path="url(#tower-window)">
-    <g class="tower-output" transform="translate(0 114)">${body[1]}</g>
-    <rect width="1280" height="48" fill="#141414"/>
-    <path d="M0 48.5h1280" stroke="#303030"/>
+    <g class="tower-output" transform="translate(0 148)">${body[1]}</g>
+    <rect width="1280" height="48" fill="#14161a"/>
+    <path d="M0 48.5h1280" stroke="#303339"/>
     <circle cx="26" cy="24" r="5" fill="#454545"/>
     <circle cx="44" cy="24" r="5" fill="#6b6b6b"/>
     <circle cx="62" cy="24" r="5" fill="#a6a6a6"/>
     <g style="font-family: ui-monospace, Consolas, monospace" fill="#d7d7d7">
-      <text x="640" y="30" text-anchor="middle" font-size="20" fill="#b7b7b7" style="font-family: inherit">bash</text>
-      <text x="30" y="89" font-size="25" style="font-family: inherit">$</text>
-      <g transform="translate(62 89)">
+      <text x="640" y="30" text-anchor="middle" font-size="20" fill="#b7b7b7" style="font-family: inherit">archlinux</text>
+      <text x="30" y="88" font-size="25" fill="#949da9" style="font-family: inherit">┌──(<tspan fill="#a8beb0">guy_who_likes_to_code@archlinux</tspan>)-[<tspan fill="#aebcd2">~/github/SavyaSanchi-Sharma (main)</tspan>]</text>
+      <text x="30" y="123" font-size="25" fill="#a8beb0" style="font-family: inherit">└─$</text>
+      <g transform="translate(86 123)">
         <text font-size="25" textLength="500" lengthAdjust="spacingAndGlyphs" clip-path="url(#tower-command)" style="font-family: inherit">gh api graphql --input query.json</text>
         <rect class="tower-caret" x="510" y="-19" width="11" height="22" rx="1" fill="#bdbdbd"/>
       </g>

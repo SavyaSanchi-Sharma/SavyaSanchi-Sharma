@@ -12,11 +12,7 @@ I build GPU inference runtimes and systems software in C++ and Rust. My open-sou
 
 ## Tech stack
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-B54922?style=for-the-badge&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/Python-285980?style=for-the-badge&logo=python&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-EAC32C?style=for-the-badge&logo=linux&logoColor=111111)
-
-![CUDA](https://img.shields.io/badge/CUDA-4D7600?style=for-the-badge&logo=nvidia&logoColor=white) ![cuDNN](https://img.shields.io/badge/cuDNN-3E6700?style=for-the-badge&logo=nvidia&logoColor=white) ![cuBLAS](https://img.shields.io/badge/cuBLAS-325600?style=for-the-badge&logo=nvidia&logoColor=white) ![HIP / ROCm](https://img.shields.io/badge/HIP%20%2F%20ROCm-AC2028?style=for-the-badge&logo=amd&logoColor=white) ![OpenMP](https://img.shields.io/badge/OpenMP-1C5379?style=for-the-badge)
-
-![OpenCV DNN](https://img.shields.io/badge/OpenCV%20DNN-4D3D98?style=for-the-badge&logo=opencv&logoColor=white) ![ONNX](https://img.shields.io/badge/ONNX-41485F?style=for-the-badge&logo=onnx&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-B63B26?style=for-the-badge&logo=pytorch&logoColor=white)
+<img src="./assets/tech-stack-terminal.svg" alt="Languages: C, C++, Rust, Python, Bash. GPU: CUDA, cuDNN, cuBLAS, HIP, ROCm, OpenMP. Inference and vision: OpenCV DNN, ONNX, PyTorch, OpenCV, NumPy. Low-level: CUDA Graphs, SIMD, RISC-V RVV, LLVM. Toolchain: Arch Linux, CMake, Git, Docker, Kubernetes. Backend: Axum, Tokio, Actix, FastAPI, PostgreSQL." width="100%">
 
 ## OpenCV 5.1.0
 
