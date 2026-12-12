@@ -1,0 +1,10 @@
+{
+  "type": "normal",
+  "fileName": "profile-slate.svg",
+  "backgroundColor": "#0d1725",
+  "foregroundColor": "#dce6f4",
+  "strongColor": "#afc8e9",
+  "weakColor": "#8da5c5",
+  "radarColor": "#6c8cb7",
+  "contribColors": ["#18273b", "#2e4462", "#46648a", "#698bb6", "#9dbde7"]
+}
