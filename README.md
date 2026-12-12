@@ -31,6 +31,14 @@ My work spans AI/ML, backend systems, generative AI, GPU-aware computing, and ed
 ![](https://github-readme-streak-stats.herokuapp.com/?user=SavyaSanchi-Sharma&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=SavyaSanchi-Sharma&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+## 3D Contribution Tower
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season.svg">
+  <img alt="3D calendar of Savya Sanchi Sharma's GitHub contributions" src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%">
+</picture>
+
 ##  GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=SavyaSanchi-Sharma&theme=radical&no-frame=true&no-bg=false&margin-w=4)
 
